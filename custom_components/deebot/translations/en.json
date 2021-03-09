@@ -9,7 +9,6 @@
             "unknown": "Unknown error",
             "invalid_country":"Country code should be two letter code, ex: us, uk, etc ",
             "invalid_continent":"Continent code should be two letter code, ex: ww, eu, etc ",
-            "invalid_path": "Please fill path",
             "select_robots": "Please select at least 1 robot"
         },
         "step": {
@@ -20,8 +19,7 @@
                     "country": "Country",
                     "continent": "Continent",
                     "live_map": "Live Map enabled",
-                    "show_color_rooms": "Show room color [BETA]",
-                    "livemappath":"Path where to save <robot_name>_LiveMap.png"
+                    "show_color_rooms": "Show room color [BETA]"
                 }
             }
         }
